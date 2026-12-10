@@ -6,7 +6,7 @@
   **The Ultimate Autonomous AI Agent Framework — Running on Local Phi-4-mini**
 
   <p>
-    <a href="https://brainRottedCoder.github.io/Ultraclaw/"><img src="https://img.shields.io/badge/Official_Website-00f0ff?style=for-the-badge&logo=vercel&logoColor=black" alt="Website" /></a>
+    <a href="https://shubhvarshney30.github.io/Ultraclaw/"><img src="https://img.shields.io/badge/Official_Website-00f0ff?style=for-the-badge&logo=vercel&logoColor=black" alt="Website" /></a>
     <img src="https://img.shields.io/badge/TIER-1%20Absolute%20Garage%20MAX-ff4444?style=for-the-badge&logo=rocket&logoColor=white" alt="Tier 1" />
     <img src="https://img.shields.io/badge/COST-$0.00%20Local-brightgreen?style=for-the-badge&logo=money&logoColor=darkgreen" alt="Zero Cost" />
     <img src="https://img.shields.io/badge/MODEL-phi4--mini-blue?style=for-the-badge&logo=microsoft&logoColor=white" alt="Phi-4-mini" />
@@ -90,7 +90,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 ollama pull phi4-mini
 
 # 3. Clone and run
-git clone https://github.com/brainRottedCoder/Ultraclaw.git
+git clone https://github.com/shubhvarshney30/Ultraclaw.git
 cd Ultraclaw
 cargo run --release -- --demo
 ```
@@ -270,7 +270,7 @@ compensate.
 ### 1. Clone & Compile
 
 ```bash
-git clone https://github.com/brainRottedCoder/Ultraclaw.git
+git clone https://github.com/shubhvarshney30/Ultraclaw.git
 cd Ultraclaw
 cargo build --release
 ```

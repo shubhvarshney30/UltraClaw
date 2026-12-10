@@ -54,7 +54,7 @@ export default function Home() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row gap-6">
-                        <a href="https://github.com/brainRottedCoder/Ultraclaw" target="_blank" rel="noreferrer" className="px-8 py-4 bg-white text-black font-bold rounded-xl hover:bg-gray-200 hover:scale-105 transition-all shadow-[0_0_40px_rgba(255,255,255,0.2)] flex items-center justify-center gap-3 text-lg group">
+                        <a href="https://github.com/shubhvarshney30/Ultraclaw" target="_blank" rel="noreferrer" className="px-8 py-4 bg-white text-black font-bold rounded-xl hover:bg-gray-200 hover:scale-105 transition-all shadow-[0_0_40px_rgba(255,255,255,0.2)] flex items-center justify-center gap-3 text-lg group">
                             <Github className="w-5 h-5" /> View on GitHub
                         </a>
                         <a href="/Ultraclaw/downloads" className="px-8 py-4 bg-black/50 text-white font-bold border border-white/20 rounded-xl hover:bg-white/10 hover:border-cyan-400/50 hover:scale-105 transition-all backdrop-blur-md flex items-center justify-center gap-3 text-lg group">

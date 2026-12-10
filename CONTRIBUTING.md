@@ -17,7 +17,7 @@ constructive.
 ### Reporting Bugs
 
 - **Search Existing Issues**: Before creating a new issue, please search
-  `https://github.com/brainRottedCoder/Ultraclaw/issues` to see if it has
+  `https://github.com/shubhvarshney30/Ultraclaw/issues` to see if it has
   already been reported.
 - **Create a Detailed Issue**: If you find a new bug, please provide as much
   detail as possible, including your OS, Rust version, and reproduction steps.

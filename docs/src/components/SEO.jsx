@@ -2,7 +2,7 @@ import React from 'react';
 import { Helmet } from 'react-helmet-async';
 
 export default function SEO({ title, description, path = "" }) {
-    const url = `https://brainRottedCoder.github.io/Ultraclaw${path}`;
+    const url = `https://shubhvarshney30.github.io/Ultraclaw${path}`;
     const sitename = "Ultraclaw AI Framework";
 
     return (

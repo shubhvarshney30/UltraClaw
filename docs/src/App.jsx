@@ -25,7 +25,7 @@ function Navbar() {
         <Link to="/downloads" className={`text-sm font-medium flex items-center gap-2 transition-colors ${location.pathname === '/downloads' ? 'text-cyan-400' : 'text-gray-400 hover:text-white'}`}>
           <Download className="w-4 h-4" /> Downloads
         </Link>
-        <a href="https://github.com/brainRottedCoder/Ultraclaw" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-white/10 hover:bg-white/20 text-white rounded-full transition-all text-sm font-medium border border-white/5">
+        <a href="https://github.com/shubhvarshney30/Ultraclaw" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-4 py-2 bg-white/10 hover:bg-white/20 text-white rounded-full transition-all text-sm font-medium border border-white/5">
           <Github className="w-4 h-4" /> GitHub
         </a>
       </div>

@@ -233,7 +233,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 ollama pull phi4-mini
 
 # Build & run
-git clone https://github.com/brainRottedCoder/Ultraclaw.git
+git clone https://github.com/shubhvarshney30/Ultraclaw.git
 cd Ultraclaw
 cargo run --release -- --demo
 ```

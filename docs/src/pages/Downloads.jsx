@@ -38,7 +38,7 @@ export default function Downloads() {
                         <h3 className="text-2xl font-bold mb-2">Windows</h3>
                         <p className="text-gray-400 text-sm mb-6">x86_64 Native Executable. Bundled with the Tauri React Desktop App.</p>
                     </div>
-                    <a href="https://github.com/brainRottedCoder/Ultraclaw/releases/latest" data-os="windows" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-blue-500 hover:text-white transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
+                    <a href="https://github.com/shubhvarshney30/Ultraclaw/releases/latest" data-os="windows" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-blue-500 hover:text-white transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
                         Download .exe
                     </a>
                 </motion.div>
@@ -51,7 +51,7 @@ export default function Downloads() {
                         <h3 className="text-2xl font-bold mb-2">macOS</h3>
                         <p className="text-gray-400 text-sm mb-6">Universal Binary (Apple Silicon M1/M2 + Intel). Notarized .dmg package.</p>
                     </div>
-                    <a href="https://github.com/brainRottedCoder/Ultraclaw/releases/latest" data-os="macos" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-gray-200 hover:text-black transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
+                    <a href="https://github.com/shubhvarshney30/Ultraclaw/releases/latest" data-os="macos" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-gray-200 hover:text-black transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
                         Download .dmg
                     </a>
                 </motion.div>
@@ -64,7 +64,7 @@ export default function Downloads() {
                         <h3 className="text-2xl font-bold mb-2">Linux</h3>
                         <p className="text-gray-400 text-sm mb-6">AppImage packaged with Linux Landlock filesystem bounding security rules.</p>
                     </div>
-                    <a href="https://github.com/brainRottedCoder/Ultraclaw/releases/latest" data-os="linux" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-orange-500 hover:text-white transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
+                    <a href="https://github.com/shubhvarshney30/Ultraclaw/releases/latest" data-os="linux" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-orange-500 hover:text-white transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
                         Get AppImage
                     </a>
                 </motion.div>
@@ -77,7 +77,7 @@ export default function Downloads() {
                         <h3 className="text-2xl font-bold mb-2">Android</h3>
                         <p className="text-gray-400 text-sm mb-6">Sideloadable mobile interface built via Tauri Mobile compilation endpoints.</p>
                     </div>
-                    <a href="https://github.com/brainRottedCoder/Ultraclaw/releases/latest" data-os="android" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-emerald-500 hover:text-white transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
+                    <a href="https://github.com/shubhvarshney30/Ultraclaw/releases/latest" data-os="android" target="_blank" rel="noreferrer" className="w-full py-4 rounded-xl bg-white/5 hover:bg-emerald-500 hover:text-white transition-colors border border-white/10 flex items-center justify-center gap-2 font-bold group-hover:border-transparent z-10">
                         Download .apk
                     </a>
                 </motion.div>
@@ -90,7 +90,7 @@ export default function Downloads() {
                     <p className="text-gray-400">Clone the Matrix from source and boot the Terminal Interface natively with Rust Cargo.</p>
                 </div>
                 <div className="bg-black/80 px-6 py-4 rounded-xl border border-white/10 font-mono text-sm text-indigo-300 flex items-center gap-4">
-                    <span>git clone https://github.com/brainRottedCoder/Ultraclaw.git</span>
+                    <span>git clone https://github.com/shubhvarshney30/Ultraclaw.git</span>
                 </div>
             </motion.div>
 
