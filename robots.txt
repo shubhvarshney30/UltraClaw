@@ -20,4 +20,4 @@ User-agent: facebookexternalhit
 Allow: /
 
 # Sitemap Location
-Sitemap: https://brainRottedCoder.github.io/Ultraclaw/sitemap.xml
+Sitemap: https://shubhvarshney30.github.io/Ultraclaw/sitemap.xml
